@@ -1,12 +1,12 @@
 cask "qterm" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.0"
+  version "0.1.1"
 
-  sha256 arm:   "fa168645199dc5c7af95bba17c9437ed95c563643957ffc5d68dc9421204c123",
-         intel: "6b4a49f06b7a37251918739be4aff076797089e4b4f795afca251e9155413a0b"
+  sha256 arm:   "b459f64b94e1c054eff92716ca5839dc97f645131736345902f1dfda712a074f",
+         intel: "56204ac50973340b3d7d535cf0c0b0b5ff2f5f3fd139eb809341610d84d01e25"
 
-  url "https://github.com/LLiuHuan/Qterm/releases/download/v0.1.0/qterm-darwin-#{arch}.zip"
+  url "https://github.com/LLiuHuan/Qterm/releases/download/v0.1.1/qterm-darwin-#{arch}.zip"
 
   name "Qterm"
   desc "Cross-platform terminal and remote desktop client"
@@ -14,7 +14,7 @@ cask "qterm" do
 
   depends_on macos: :monterey
 
-  app "qterm.app"
+  app "Qterm.app"
 
   caveats do
     <<~EOS
