@@ -3,8 +3,8 @@ cask "qterm" do
 
   version "0.1.2"
 
-  sha256 arm:   "9c94261c3e626f14fd7f2624d6305f69f0dd45dfe5814d4416b208591993879b",
-         intel: "31bcab9a805d5cc4274042845ec895ce84715f0d412a916ec744c9e5aedfdafb"
+  sha256 arm:   "783c0dacc7752152359ec8df9f23a06d902d8b3cfba79ed93897aac38b3fb683",
+         intel: "178a8df5a41c24142aa20bf57555267b6dc1409a006223c76c568a5a44108cba"
 
   url "https://github.com/LLiuHuan/Qterm/releases/download/v0.1.2/qterm-darwin-#{arch}.zip"
 
