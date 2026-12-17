@@ -1,12 +1,12 @@
 cask "qterm" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.9"
+  version "0.2.0"
 
-  sha256 arm:   "2666f3c39aeed2fe6f87038a32c7737b703b1a95dfb484f494712da10aa4b63d",
-         intel: "4a9ba31c1f79d0449cb3f3adca16edadf526d92a18a1e907c391f0f5a03bf95e"
+  sha256 arm:   "837f2270ec26392c6ed45ff41e279cc6788d103f91c4c28950ec51aa5e43fa48",
+         intel: "5f6b9632cf72270f3ea87a535af60007c2c8703adb546a1d3184880d5bd54542"
 
-  url "https://github.com/LLiuHuan/Qterm/releases/download/v0.1.9/qterm-darwin-#{arch}.zip"
+  url "https://github.com/LLiuHuan/Qterm/releases/download/v0.2.0/qterm-darwin-#{arch}.zip"
 
   name "Qterm"
   desc "Cross-platform terminal and remote desktop client"
